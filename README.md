@@ -40,13 +40,57 @@ Week	Phase	Deliverables
 
 Roles & Responsibilities:
 We are working on all the tasks “grouping” according these roles
-Team Member	Role	Week 1	Week 2	Week 3	Week 4
-	Data Engineer	Designs the SQL data model, loads the data and writes the validation queries	Supports SQL queries for all questions	Prepares monthly time-series datasets	Creates the SQL views and tests the data connection
-	Data Analyst (Products and Regions)	Cleans the data in pandas (dates, missing values, duplicates, product names)	Answers questions 	Builds the Linear Regression baseline and the category forecasts	Writes the report sections on data, cleaning and analysis
-	Data Analyst (Customers and Operations)	Creates derived features (Year, Month, Quarter, Shipping Days) and quality charts	Answers questions 	Builds forecasts Measures by region,	Writes the report sections on forecasting, recommendations and limitations
-	BI Developer and Presentation Lead	Documents the data dictionary and the before/after cleaning summary	Reviews the charts and keeps the question document consistent	Produces the final forecast plots and interprets the results	Builds and tests the dashboard and prepares the final presentation
+Team Member	Role	Week 1	Week 2	Week 3	Week 4-5
+Marwa Hussein	Data Engineer	Designs the SQL data model, loads the data and writes the validation queries	Supports SQL queries for all questions	Prepares monthly time-series datasets	Creates the SQL views and tests the data connection
+Omnia Mahmoud	Data Analyst (Products and Regions)	Cleans the data in pandas (dates, missing values, duplicates, product names)	Answers questions 	Builds the Linear Regression baseline and the category forecasts	Writes the report sections on data, cleaning and analysis
+-Omnia Mahmoud
+-Marwa Hussein
+- Ahmed Atef	Data Analyst (Customers and Operations)	Creates derived features (Year, Month, Quarter, Shipping Days) and quality charts	Answers questions 	Builds forecasts Measures by region	Writes the report sections on forecasting, recommendations and limitations
+-Omnia Mahmoud
+-Marwa Hussein
+- Ahmed Atef	BI Developer and Presentation Lead	Documents the data dictionary and the before/after cleaning summary	Reviews the charts and keeps the question document consistent	Produces the final forecast plots and interprets the results	Builds and tests the dashboard and prepares the final presentation
 
 Tools: 
-SQL, Python, Tableau, Power BI
+SQL, Python, Power BI, Figma
+
+
+
+
+KPIS
+Overview
+•	Total Sales
+•	Total Profit
+•	Profit Margin %
+•	Total Quantity Sold
+Product Performance
+•	Total Sales
+•	Total Profit
+•	Profit Margin %
+Customer Analysis
+•	Total Customers
+•	Repeat Customers
+•	Repeat Purchase Rate %
+•	Customer Lifetime Value
+•	Sales per Customer
+•	Customer Count (by Customer Type and Segment)
+•	Frequency (purchase frequency per customer)
+ Returns
+•	Return Rate % (Lines)
+•	Return Rate % (Value)
+•	Return Rate % (Orders)
+•	Returned Lines
+•	Total Refund Amount
+•	Avg Refund per Return
 
 Instructor:     Eng. Abdelrahman Ashour
+
+Project Files:
+	Readme StoreSalesProject
+	StroreSales Infographic File 
+	StoreSales CSV Files
+	StroreSales PYTHON File
+	StoreSales SQL File
+	StoreSales POWER BI File
+	Power Point Presentation
+
+
